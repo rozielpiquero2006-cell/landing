@@ -33,7 +33,6 @@ function showSlide(index) {
         );
 
     });
-
 }
 
 if (hero) {
