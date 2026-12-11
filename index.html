@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mariana | Design Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="site-shell">
+
+    <header class="site-header">
+
+        <a class="brand" href="#home">
+            <span class="brand-name">RP</span>
+            <span class="brand-subtitle">COMPUTER SCIENTIST</span>
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a class="active" href="#home">HOME</a>
+            <a href="#about">ABOUT ME</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#work">PROJECTS</a>
+            <a class="nav-cta" href="#contact">CONTACT ↗</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-background"
+                 id="heroBackground"
+                 aria-hidden="true">
+
+                <img class="background-slide is-active"
+                     src="images/picture1.jpg"
+                     alt="Background picture 1">
+
+                <img class="background-slide"
+                     src="images/picture2.jpg"
+                     alt="Background picture 2">
+
+                <img class="background-slide"
+                     src="images/picture3.jpg"
+                     alt="Background picture 3">
+
+            </div>
+
+            <div class="hero-content">
+
+                <div class="profile-frame">
+
+                    <img class="profile-image"
+                         src="images/profile.jpg.jpg"
+                         alt="My profile picture">
+
+                </div>
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+                        HELLO, I'M
+                    </p>
+
+                    <h1>
+                        <span>ROZIEL PIQUERO</span>
+                    </h1>
+
+                    <h2>COMPUTER SCIENTIST</h2>
+
+                    <p class="hero-description">
+I am passionate about exploring technology, learning programming, developing innovative 
+ideas, and creating digital solutions that make everyday tasks easier.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a class="hero-button primary-button"
+                           href="#contact">
+                            CONTACT ME
+                        </a>
+
+                        <a class="hero-button secondary-button"
+                           href="#about">
+                            EXPLORE MORE
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-arrow previous-arrow"
+                    id="previousSlide"
+                    type="button"
+                    aria-label="Previous background picture">
+                ‹
+            </button>
+
+            <button class="carousel-arrow next-arrow"
+                    id="nextSlide"
+                    type="button"
+                    aria-label="Next background picture">
+                ›
+            </button>
+
+            <div class="carousel-controls">
+
+                <button class="carousel-dot is-active"
+                        type="button"
+                        data-slide="0"
+                        aria-label="Show background 1">
+                </button>
+
+                <button class="carousel-dot"
+                        type="button"
+                        data-slide="1"
+                        aria-label="Show background 2">
+                </button>
+
+                <button class="carousel-dot"
+                        type="button"
+                        data-slide="2"
+                        aria-label="Show background 3">
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="about section" id="about">
+
+            <p class="eyebrow">ABOUT ME</p>
+
+            <p class="about-description">
+                I am a Computer Science student who enjoys learning about technology, exploring new things, and developing my skills in programming. I am a simple, friendly, and hardworking person who believes 
+                that every experience is an opportunity to learn, grow, and improve.
+            </p>
+
+        </section>
+
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2 class="section-title">
+                        My <em>Skills.</em>
+                    </h2>
+                </div>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+
+                    <div class="skill-info">
+                        <h3>Programming</h3>
+                        <span>90%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress"
+                             style="--percentage: 90%">
+                        </div>
+                    </div>
+
+                    <p>
+                        Writing and understanding basic code to create simple programs.
+                    </p>
+
+                </article>
+
+
+                <article class="skill-card">
+
+                    <div class="skill-info">
+                        <h3>Problem-Solving</h3>
+                        <span>95%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress"
+                             style="--percentage: 85%">
+                        </div>
+                    </div>
+
+                    <p>
+                        Finding solutions to challenges through logical and critical thinking.
+                    </p>
+
+                </article>
+
+
+                <article class="skill-card">
+
+                    <div class="skill-info">
+                        <h3>Computer Troubleshooting</h3>
+                        <span>80%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress"
+                             style="--percentage: 80%">
+                        </div>
+                    </div>
+
+                    <p>
+                        Identifying and fixing basic computer hardware and software issues.
+                    </p>
+
+                </article>
+
+
+                <article class="skill-card">
+
+                    <div class="skill-info">
+                        <h3>Web Development</h3>
+                        <span>95%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress"
+                             style="--percentage: 95%">
+                        </div>
+                    </div>
+
+                    <p>
+                        DeCreating and designing websites using HTML, CSS, and JavaScript.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="section work-section" id="work">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">MY SELECTED WORK</p>
+
+                    <h2 class="section-title">
+                        Featured <em>Projects.</em>
+                    </h2>
+                </div>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <span class="project-number">01</span>
+
+                    <h3>Parkora – 3D Parking lot Planning Website</h3>
+
+                    <p>
+                        A website that allows users to design and visualize 
+                        park layouts in 3D by adding trees, benches, flowers, and other features.
+                    </p>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-number">02</span>
+
+                    <h3>Wi-Fi Vending Machine Using Plastic Bottles</h3>
+
+                    <p>
+                       A recycling-based system that 
+                       provides five minutes of internet access for every accepted plastic bottle.
+                    </p>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-number">03</span>
+
+                    <h3>SmartNotes App Prototype</h3>
+
+                    <p>
+                        A digital note-taking application designed 
+                        to help users organize notes and manage important information easily.
+                    </p>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-number">04</span>
+
+                    <h3>PocketMedic App Prototype</h3>
+
+                    <p>
+                        A mobile application concept designed to provide users 
+                        with easy access to basic health information and helpful medical resources.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="contact-section" id="contact">
+
+        <div class="contact-copy">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>
+                Let's<br>
+                <em>build.</em>
+            </h2>
+
+            <p>
+                something innovative.
+            </p>
+
+            <a class="pill-button"
+               href="mailto:hello@marianastudio.com">
+                CONTACT ME <span>→</span>
+            </a>
+
+        </div>
+
+
+        <div class="contact-details">
+
+            <a href="mailto:rozielpiquero2006@gmail.com">
+                ✉ rozielpiquero2006@gmail.com
+            </a>
+
+            <a href="#contact">
+                ◎ @rozielpiquero
+            </a>
+
+            <p>⌖ Surigao Cityi</p>
+
+        </div>
+
+        <div class="contact-flower">✿</div>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
